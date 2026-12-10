@@ -1,0 +1,6 @@
+OrderFlow independent plain text note
+
+Device P-01 is inspected before the morning shift.
+The inspection result is recorded in the equipment log.
+
+Special symbols: # @ & < > and 中文说明。

@@ -1,0 +1,24 @@
+FROM python:3.13-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+
+RUN pip install --no-cache-dir \
+    "celery[redis]==5.6.3" \
+    "SQLAlchemy>=2.0,<2.1" \
+    "PyMySQL[rsa]>=1.1,<2" \
+    "openpyxl==3.1.5" \
+    "python-docx>=1.2,<2" \
+    "pypdf>=6,<7" \
+    "ollama==0.6.3" \
+    "qdrant-client==1.20.0"
+RUN useradd --create-home --uid 10001 orderflow
+
+COPY --chown=orderflow:orderflow app/ ./app/
+
+USER orderflow
+
+CMD ["celery", "-A", "app.celery_app:celery_app", "worker", "--loglevel=INFO", "--pool=prefork", "--concurrency=2"]

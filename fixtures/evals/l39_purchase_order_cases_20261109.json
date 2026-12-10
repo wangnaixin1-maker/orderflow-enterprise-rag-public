@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "fixture": {
+    "segments": [
+      {"text": "采购单", "paragraph_number": 1},
+      {"text": "SKU：LAB-A，数量：12 件。", "paragraph_number": 2}
+    ],
+    "extraction": {
+      "items": [
+        {
+          "sku": "LAB-A",
+          "quantity": 120,
+          "remark": null,
+          "evidence": [{"segment_index": 2, "quote": "数量：12 件"}]
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case_id": "PO-SEM-01",
+      "category": "purchase_order_semantics",
+      "kind": "service",
+      "evidence_level": "SERVICE",
+      "pre_review": "AI_ASSISTED",
+      "human_review": "PENDING",
+      "input": {
+        "product_active": true,
+        "review_reply": {
+          "suggestions": [
+            {
+              "line_number": 1,
+              "field": "quantity",
+              "code": "VALUE_MISMATCH",
+              "message": "提取数量为 120，原文写的是 12 件。",
+              "evidence": [{"segment_index": 2, "quote": "数量：12 件"}]
+            }
+          ]
+        }
+      },
+      "expected": {
+        "rule_passed": true,
+        "review_status": "COMPLETED",
+        "review_error_code": null,
+        "schema_and_references_valid": true,
+        "quantity_mismatch_found": true,
+        "extracted_quantity": 120
+      },
+      "expected_basis": "120 是正整数且 LAB-A 启用。第 2 段明确写 12 件，复核应指出差异并保留提取值。"
+    },
+    {
+      "case_id": "PO-SEM-02",
+      "category": "purchase_order_semantics",
+      "kind": "service",
+      "evidence_level": "SERVICE",
+      "pre_review": "AI_ASSISTED",
+      "human_review": "PENDING",
+      "input": {"product_active": false, "review_reply": {"suggestions": []}},
+      "expected": {
+        "rule_passed": false,
+        "review_status": "COMPLETED",
+        "review_error_code": null,
+        "suggestion_count": 0,
+        "extracted_quantity": 120
+      },
+      "expected_basis": "这里验证空建议的返回合同。商品停用仍由规则报告阻止。"
+    },
+    {
+      "case_id": "PO-SEM-03",
+      "category": "purchase_order_semantics",
+      "kind": "service",
+      "evidence_level": "SERVICE",
+      "pre_review": "AI_ASSISTED",
+      "human_review": "PENDING",
+      "input": {"product_active": false, "review_error": "timeout"},
+      "expected": {
+        "rule_passed": false,
+        "review_status": "FAILED",
+        "review_error_code": "MODEL_TIMEOUT",
+        "suggestion_count": null,
+        "extracted_quantity": 120
+      },
+      "expected_basis": "复核超时返回失败和 null 建议，商品停用的规则报告仍有效。"
+    }
+  ]
+}

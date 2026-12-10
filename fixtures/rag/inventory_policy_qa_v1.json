@@ -1,0 +1,123 @@
+{
+  "dataset_version": 1,
+  "source_file": "inventory_policy_v1.md",
+  "source_sha256": "28007d54af37effbab4f3b940df7aa905769f90091b5c90990ecf2cb69b7138b",
+  "scoring_note": "参考答案按事实含义核对，无需逐字匹配。有依据的问题应能定位到期望段落；无依据的问题应明确说明资料未提供，不猜测数字或规则。",
+  "cases": [
+    {
+      "case_id": "RAG23-001",
+      "question": "停用商品还能继续销售吗？",
+      "answerable": true,
+      "expected_answer": "不能，制度规定停用商品不得销售。",
+      "required_facts": [
+        "停用商品不得销售"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 2
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-002",
+      "question": "订单还在待确认状态，会扣库存吗？",
+      "answerable": true,
+      "expected_answer": "不会。待确认订单不扣减库存，订单确认成功时才扣减库存。",
+      "required_facts": [
+        "待确认订单不扣减库存",
+        "订单确认成功时扣减库存"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 3
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-003",
+      "question": "库存多久盘点一次？",
+      "answerable": true,
+      "expected_answer": "每周进行一次库存盘点。",
+      "required_facts": [
+        "每周进行一次库存盘点"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 4
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-004",
+      "question": "发现账面库存和实际库存不一致，可以直接修改账面库存吗？",
+      "answerable": true,
+      "expected_answer": "不能直接修改。必须先由仓库负责人复核，复核后才能更正账面库存，并保留盘点及更正的原始记录。",
+      "required_facts": [
+        "必须先由仓库负责人复核",
+        "复核后才能更正账面库存",
+        "盘点及更正的原始记录必须保留"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 4
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-005",
+      "question": "采购单要记录哪些信息，采购单及审核记录至少保存多久？",
+      "answerable": true,
+      "expected_answer": "采购单应记录供应商名称、商品 SKU 和采购数量，采购单及审核记录至少保留一年。",
+      "required_facts": [
+        "供应商名称、商品 SKU 和采购数量",
+        "采购单及审核记录至少保留一年"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 5
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-006",
+      "question": "停用商品可以销售吗，库存盘点多久做一次？",
+      "answerable": true,
+      "expected_answer": "停用商品不得销售；库存每周盘点一次。",
+      "required_facts": [
+        "停用商品不得销售",
+        "每周进行一次库存盘点"
+      ],
+      "expected_sources": [
+        {
+          "page_number": null,
+          "paragraph_number": 2
+        },
+        {
+          "page_number": null,
+          "paragraph_number": 4
+        }
+      ]
+    },
+    {
+      "case_id": "RAG23-007",
+      "question": "供应商收到采购单后必须在几天内送货？",
+      "answerable": false,
+      "expected_answer": "这份制度未说明供应商的送货期限，无法据此确定天数。",
+      "required_facts": [],
+      "expected_sources": []
+    },
+    {
+      "case_id": "RAG23-008",
+      "question": "库存低于多少件时必须自动采购？",
+      "answerable": false,
+      "expected_answer": "这份制度未规定自动采购阈值或自动采购规则，无法据此确定库存数量。",
+      "required_facts": [],
+      "expected_sources": []
+    }
+  ]
+}

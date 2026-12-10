@@ -1,0 +1,215 @@
+{
+  "elements": [
+    {
+      "id": "f07-md-h1",
+      "kind": "heading",
+      "location": {
+        "file": "source/F07_guide.md",
+        "level": 1
+      },
+      "text": "# Purchase and inspection field notes"
+    },
+    {
+      "id": "f07-md-h2-a",
+      "kind": "heading",
+      "location": {
+        "file": "source/F07_guide.md",
+        "level": 2
+      },
+      "text": "## Purchase workflow"
+    },
+    {
+      "id": "f07-md-ul-1",
+      "kind": "unordered_list_item",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "- Verify SKU LAB-A-001 before approval."
+    },
+    {
+      "id": "f07-md-ul-2",
+      "kind": "unordered_list_item",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "- Record the material code MAT-101."
+    },
+    {
+      "id": "f07-md-ol-1",
+      "kind": "ordered_list_item",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "1. Confirm the order."
+    },
+    {
+      "id": "f07-md-ol-2",
+      "kind": "ordered_list_item",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "2. Reserve the approved quantity."
+    },
+    {
+      "id": "f07-md-code",
+      "kind": "code_block",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "if order.status == \"CONFIRMED\":\n    reserve(order.sku)"
+    },
+    {
+      "id": "f07-md-h2-b",
+      "kind": "heading",
+      "location": {
+        "file": "source/F07_guide.md",
+        "level": 2
+      },
+      "text": "## Equipment checks"
+    },
+    {
+      "id": "f07-md-symbols",
+      "kind": "paragraph",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "Special symbols: # @ & < > [ ] { } | \\ and 中文标记。"
+    },
+    {
+      "id": "f07-md-long",
+      "kind": "long_paragraph",
+      "location": {
+        "file": "source/F07_guide.md"
+      },
+      "text": "Long paragraph anchor: Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. END-OF-LONG-PARAGRAPH."
+    },
+    {
+      "id": "f07-txt-title",
+      "kind": "paragraph",
+      "location": {
+        "file": "source/F07_notes.txt"
+      },
+      "text": "OrderFlow independent plain text note"
+    },
+    {
+      "id": "f07-txt-device",
+      "kind": "paragraph",
+      "location": {
+        "file": "source/F07_notes.txt"
+      },
+      "text": "Device P-01 is inspected before the morning shift."
+    },
+    {
+      "id": "f07-txt-log",
+      "kind": "paragraph",
+      "location": {
+        "file": "source/F07_notes.txt"
+      },
+      "text": "The inspection result is recorded in the equipment log."
+    },
+    {
+      "id": "f07-txt-symbols",
+      "kind": "paragraph",
+      "location": {
+        "file": "source/F07_notes.txt"
+      },
+      "text": "Special symbols: # @ & < > and 中文说明。"
+    }
+  ],
+  "expected_reading_order": [
+    "f07-md-h1",
+    "f07-md-h2-a",
+    "f07-md-ul-1",
+    "f07-md-ul-2",
+    "f07-md-ol-1",
+    "f07-md-ol-2",
+    "f07-md-code",
+    "f07-md-h2-b",
+    "f07-md-symbols",
+    "f07-md-long",
+    "f07-txt-title",
+    "f07-txt-device",
+    "f07-txt-log",
+    "f07-txt-symbols"
+  ],
+  "fixture_id": "F07",
+  "key_text_assertions": [
+    {
+      "element_id": "f07-md-h1",
+      "text": "# Purchase and inspection field notes"
+    },
+    {
+      "element_id": "f07-md-h2-a",
+      "text": "## Purchase workflow"
+    },
+    {
+      "element_id": "f07-md-ul-1",
+      "text": "- Verify SKU LAB-A-001 before approval."
+    },
+    {
+      "element_id": "f07-md-ul-2",
+      "text": "- Record the material code MAT-101."
+    },
+    {
+      "element_id": "f07-md-ol-1",
+      "text": "1. Confirm the order."
+    },
+    {
+      "element_id": "f07-md-ol-2",
+      "text": "2. Reserve the approved quantity."
+    },
+    {
+      "element_id": "f07-md-code",
+      "text": "if order.status == \"CONFIRMED\":\n    reserve(order.sku)"
+    },
+    {
+      "element_id": "f07-md-h2-b",
+      "text": "## Equipment checks"
+    },
+    {
+      "element_id": "f07-md-symbols",
+      "text": "Special symbols: # @ & < > [ ] { } | \\ and 中文标记。"
+    },
+    {
+      "element_id": "f07-md-long",
+      "text": "Long paragraph anchor: Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. Inventory evidence must preserve source order, exact symbols, and the distinction between on-hand and reserved quantity. END-OF-LONG-PARAGRAPH."
+    },
+    {
+      "element_id": "f07-txt-title",
+      "text": "OrderFlow independent plain text note"
+    },
+    {
+      "element_id": "f07-txt-device",
+      "text": "Device P-01 is inspected before the morning shift."
+    },
+    {
+      "element_id": "f07-txt-log",
+      "text": "The inspection result is recorded in the equipment log."
+    },
+    {
+      "element_id": "f07-txt-symbols",
+      "text": "Special symbols: # @ & < > and 中文说明。"
+    }
+  ],
+  "location_tolerance": {
+    "file": 0,
+    "relative_order": 0
+  },
+  "long_paragraph_min_chars": 800,
+  "source_files": [
+    "source/F07_guide.md",
+    "source/F07_notes.txt"
+  ],
+  "structure_boundaries": [
+    {
+      "kind": "file",
+      "name": "source/F07_guide.md",
+      "next_file": "source/F07_notes.txt"
+    },
+    {
+      "ends_before": "f07-md-h2-b",
+      "kind": "code_fence",
+      "starts_after": "f07-md-ol-2"
+    }
+  ]
+}

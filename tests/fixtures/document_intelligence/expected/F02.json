@@ -1,0 +1,258 @@
+{
+  "elements": [
+    {
+      "id": "f02-title",
+      "kind": "heading",
+      "location": {
+        "level": 1,
+        "page": 1
+      },
+      "text": "PURCHASE MATERIALS - CONTINUED TABLE"
+    },
+    {
+      "id": "f02-caption-1",
+      "kind": "table_caption",
+      "location": {
+        "page": 1
+      },
+      "text": "Table 1. Approved procurement lines"
+    },
+    {
+      "id": "f02-header-1",
+      "kind": "table_header",
+      "location": {
+        "page": 1
+      },
+      "text": "Line | SKU | Material code | Quantity"
+    },
+    {
+      "id": "f02-row-1",
+      "kind": "table_row",
+      "location": {
+        "page": 1,
+        "row": 1
+      },
+      "text": "1 | LAB-A-001 | MAT-201 | 12"
+    },
+    {
+      "id": "f02-row-2",
+      "kind": "table_row",
+      "location": {
+        "page": 1,
+        "row": 2
+      },
+      "text": "2 | LAB-B-002 | MAT-202 | 5"
+    },
+    {
+      "id": "f02-row-3",
+      "kind": "table_row",
+      "location": {
+        "page": 1,
+        "row": 3
+      },
+      "text": "3 | LAB-C-003 | MAT-203 | 18"
+    },
+    {
+      "id": "f02-page-1",
+      "kind": "page_marker",
+      "location": {
+        "page": 1
+      },
+      "text": "Page 1 of 2"
+    },
+    {
+      "id": "f02-caption-2",
+      "kind": "table_caption",
+      "location": {
+        "page": 2
+      },
+      "text": "Table 1. Approved procurement lines (continued)"
+    },
+    {
+      "id": "f02-header-2",
+      "kind": "table_header",
+      "location": {
+        "page": 2
+      },
+      "text": "Line | SKU | Material code | Quantity"
+    },
+    {
+      "id": "f02-row-4",
+      "kind": "table_row",
+      "location": {
+        "page": 2,
+        "row": 4
+      },
+      "text": "4 | LAB-D-004 | MAT-204 | 3"
+    },
+    {
+      "id": "f02-row-5",
+      "kind": "table_row",
+      "location": {
+        "page": 2,
+        "row": 5
+      },
+      "text": "5 | LAB-E-005 | MAT-205 | 9"
+    },
+    {
+      "id": "f02-row-6",
+      "kind": "table_row",
+      "location": {
+        "page": 2,
+        "row": 6
+      },
+      "text": "6 | LAB-F-006 | MAT-206 | 14"
+    },
+    {
+      "id": "f02-page-2",
+      "kind": "page_marker",
+      "location": {
+        "page": 2
+      },
+      "text": "Page 2 of 2"
+    }
+  ],
+  "expected_reading_order": [
+    "f02-title",
+    "f02-caption-1",
+    "f02-header-1",
+    "f02-row-1",
+    "f02-row-2",
+    "f02-row-3",
+    "f02-page-1",
+    "f02-caption-2",
+    "f02-header-2",
+    "f02-row-4",
+    "f02-row-5",
+    "f02-row-6",
+    "f02-page-2"
+  ],
+  "fixture_id": "F02",
+  "key_text_assertions": [
+    {
+      "element_id": "f02-title",
+      "text": "PURCHASE MATERIALS - CONTINUED TABLE"
+    },
+    {
+      "element_id": "f02-caption-1",
+      "text": "Table 1. Approved procurement lines"
+    },
+    {
+      "element_id": "f02-header-1",
+      "text": "Line | SKU | Material code | Quantity"
+    },
+    {
+      "element_id": "f02-row-1",
+      "text": "1 | LAB-A-001 | MAT-201 | 12"
+    },
+    {
+      "element_id": "f02-row-2",
+      "text": "2 | LAB-B-002 | MAT-202 | 5"
+    },
+    {
+      "element_id": "f02-row-3",
+      "text": "3 | LAB-C-003 | MAT-203 | 18"
+    },
+    {
+      "element_id": "f02-caption-2",
+      "text": "Table 1. Approved procurement lines (continued)"
+    },
+    {
+      "element_id": "f02-header-2",
+      "text": "Line | SKU | Material code | Quantity"
+    },
+    {
+      "element_id": "f02-row-4",
+      "text": "4 | LAB-D-004 | MAT-204 | 3"
+    },
+    {
+      "element_id": "f02-row-5",
+      "text": "5 | LAB-E-005 | MAT-205 | 9"
+    },
+    {
+      "element_id": "f02-row-6",
+      "text": "6 | LAB-F-006 | MAT-206 | 14"
+    }
+  ],
+  "location_tolerance": {
+    "page": 0,
+    "row_order": 0
+  },
+  "page_count": 2,
+  "source_files": [
+    "source/F02_continued_table.pdf"
+  ],
+  "structure_boundaries": [
+    {
+      "first_row_after_break": "f02-row-4",
+      "from_page": 1,
+      "kind": "table_continuation",
+      "last_row_before_break": "f02-row-3",
+      "repeated_header_ids": [
+        "f02-header-1",
+        "f02-header-2"
+      ],
+      "table_id": "table-1",
+      "to_page": 2
+    }
+  ],
+  "tables": [
+    {
+      "headers": [
+        "Line",
+        "SKU",
+        "Material code",
+        "Quantity"
+      ],
+      "id": "table-1",
+      "pages": [
+        1,
+        2
+      ],
+      "rows": [
+        {
+          "line": 1,
+          "material_code": "MAT-201",
+          "page": 1,
+          "quantity": 12,
+          "sku": "LAB-A-001"
+        },
+        {
+          "line": 2,
+          "material_code": "MAT-202",
+          "page": 1,
+          "quantity": 5,
+          "sku": "LAB-B-002"
+        },
+        {
+          "line": 3,
+          "material_code": "MAT-203",
+          "page": 1,
+          "quantity": 18,
+          "sku": "LAB-C-003"
+        },
+        {
+          "line": 4,
+          "material_code": "MAT-204",
+          "page": 2,
+          "quantity": 3,
+          "sku": "LAB-D-004"
+        },
+        {
+          "line": 5,
+          "material_code": "MAT-205",
+          "page": 2,
+          "quantity": 9,
+          "sku": "LAB-E-005"
+        },
+        {
+          "line": 6,
+          "material_code": "MAT-206",
+          "page": 2,
+          "quantity": 14,
+          "sku": "LAB-F-006"
+        }
+      ]
+    }
+  ]
+}

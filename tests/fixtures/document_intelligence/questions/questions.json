@@ -1,0 +1,116 @@
+[
+  {
+    "expected_answer": "CONFIRMED",
+    "expected_evidence_location": {
+      "element_id": "f01-p-reserve",
+      "page": 1,
+      "source_file": "source/F01_policy_multipage.pdf"
+    },
+    "fixture_id": "F01",
+    "question": "库存预留发生在订单哪个状态之后？",
+    "question_id": "Q01"
+  },
+  {
+    "expected_answer": "reserved quantity",
+    "expected_evidence_location": {
+      "element_id": "f01-p-cancel",
+      "page": 2,
+      "source_file": "source/F01_policy_multipage.pdf"
+    },
+    "fixture_id": "F01",
+    "question": "订单取消后释放什么库存？",
+    "question_id": "Q02"
+  },
+  {
+    "expected_answer": "Chapter 2",
+    "expected_evidence_location": {
+      "element_id": "f01-h2-2",
+      "page": 2,
+      "source_file": "source/F01_policy_multipage.pdf"
+    },
+    "fixture_id": "F01",
+    "question": "取消订单后的释放规定属于第几章？",
+    "question_id": "Q03"
+  },
+  {
+    "expected_answer": "MAT-206",
+    "expected_evidence_location": {
+      "element_id": "f02-row-6",
+      "page": 2,
+      "row": 6,
+      "source_file": "source/F02_continued_table.pdf"
+    },
+    "fixture_id": "F02",
+    "question": "跨页表格最后一行对应哪个物料编码？",
+    "question_id": "Q04"
+  },
+  {
+    "expected_answer": "before the morning shift",
+    "expected_evidence_location": {
+      "body_order": 4,
+      "element_id": "f03-p-pump",
+      "source_file": "source/F03_structured.docx"
+    },
+    "fixture_id": "F03",
+    "question": "设备 P-01 应在什么时候巡检？",
+    "question_id": "Q05"
+  },
+  {
+    "expected_answer": "Repair",
+    "expected_evidence_location": {
+      "element_id": "f04-row-2",
+      "source_file": "source/F04_merged_table.docx",
+      "table_row": 4
+    },
+    "fixture_id": "F04",
+    "question": "复杂巡检表中 Valve V-02 的状态是什么？",
+    "question_id": "Q06"
+  },
+  {
+    "expected_answer": "120",
+    "expected_evidence_location": {
+      "column": "C",
+      "element_id": "f05-stock-a",
+      "row": 3,
+      "sheet": "Stock",
+      "source_file": "source/F05_inventory.xlsx"
+    },
+    "fixture_id": "F05",
+    "question": "库存工作簿 Stock Sheet 中 LAB-A-001 的在库数是多少？",
+    "question_id": "Q07"
+  },
+  {
+    "expected_answer": "12.50",
+    "expected_evidence_location": {
+      "column": "单价",
+      "element_id": "f06-row-a",
+      "row": 2,
+      "source_file": "source/F06_purchasing.csv"
+    },
+    "fixture_id": "F06",
+    "question": "SKU LAB-A-001 的单价是多少？",
+    "question_id": "Q08"
+  },
+  {
+    "expected_answer": "CONFIRMED",
+    "expected_evidence_location": {
+      "element_id": "f07-md-code",
+      "section": "Purchase workflow",
+      "source_file": "source/F07_guide.md"
+    },
+    "fixture_id": "F07",
+    "question": "Markdown 代码块在哪个订单状态执行预留？",
+    "question_id": "Q09"
+  },
+  {
+    "expected_answer": "before the morning shift",
+    "expected_evidence_location": {
+      "element_id": "f07-txt-device",
+      "paragraph": 2,
+      "source_file": "source/F07_notes.txt"
+    },
+    "fixture_id": "F07",
+    "question": "独立 TXT 中设备 P-01 在何时巡检？",
+    "question_id": "Q10"
+  }
+]

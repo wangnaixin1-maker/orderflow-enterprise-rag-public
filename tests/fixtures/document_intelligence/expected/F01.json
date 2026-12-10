@@ -1,0 +1,249 @@
+{
+  "elements": [
+    {
+      "id": "f01-h1",
+      "kind": "heading",
+      "location": {
+        "level": 1,
+        "page": 1
+      },
+      "text": "ORDERFLOW INVENTORY AND ORDER POLICY"
+    },
+    {
+      "id": "f01-h2-1",
+      "kind": "heading",
+      "location": {
+        "level": 2,
+        "page": 1
+      },
+      "text": "Chapter 1. Order confirmation"
+    },
+    {
+      "id": "f01-h3-1",
+      "kind": "heading",
+      "location": {
+        "level": 3,
+        "page": 1
+      },
+      "text": "1.1 Reservation timing"
+    },
+    {
+      "id": "f01-p-reserve",
+      "kind": "paragraph",
+      "location": {
+        "page": 1
+      },
+      "text": "Reserve inventory only after the order enters CONFIRMED state."
+    },
+    {
+      "id": "f01-p-ledger",
+      "kind": "paragraph",
+      "location": {
+        "page": 1
+      },
+      "text": "The reservation is a ledger quantity linked to the confirmed order."
+    },
+    {
+      "id": "f01-ol-1",
+      "kind": "ordered_list_item",
+      "location": {
+        "ordinal": 1,
+        "page": 1
+      },
+      "text": "1. Validate the order items."
+    },
+    {
+      "id": "f01-ol-2",
+      "kind": "ordered_list_item",
+      "location": {
+        "ordinal": 2,
+        "page": 1
+      },
+      "text": "2. Confirm the order."
+    },
+    {
+      "id": "f01-ul-1",
+      "kind": "unordered_list_item",
+      "location": {
+        "page": 1
+      },
+      "text": "- Keep the stock ledger traceable."
+    },
+    {
+      "id": "f01-ul-2",
+      "kind": "unordered_list_item",
+      "location": {
+        "page": 1
+      },
+      "text": "- Reject requests with a missing SKU."
+    },
+    {
+      "id": "f01-page-1",
+      "kind": "page_marker",
+      "location": {
+        "page": 1
+      },
+      "text": "Page 1 of 2"
+    },
+    {
+      "id": "f01-h2-2",
+      "kind": "heading",
+      "location": {
+        "level": 2,
+        "page": 2
+      },
+      "text": "Chapter 2. Cancellation and release"
+    },
+    {
+      "id": "f01-h3-2",
+      "kind": "heading",
+      "location": {
+        "level": 3,
+        "page": 2
+      },
+      "text": "2.1 Release rule"
+    },
+    {
+      "id": "f01-p-cancel",
+      "kind": "paragraph",
+      "location": {
+        "page": 2
+      },
+      "text": "When a CONFIRMED order is CANCELED, release its reserved quantity."
+    },
+    {
+      "id": "f01-p-onhand",
+      "kind": "paragraph",
+      "location": {
+        "page": 2
+      },
+      "text": "Do not release physical on-hand stock a second time."
+    },
+    {
+      "id": "f01-ul-3",
+      "kind": "unordered_list_item",
+      "location": {
+        "page": 2
+      },
+      "text": "- Record the cancellation reason."
+    },
+    {
+      "id": "f01-ul-4",
+      "kind": "unordered_list_item",
+      "location": {
+        "page": 2
+      },
+      "text": "- Retain the original order reference."
+    },
+    {
+      "id": "f01-page-2",
+      "kind": "page_marker",
+      "location": {
+        "page": 2
+      },
+      "text": "Page 2 of 2"
+    }
+  ],
+  "expected_reading_order": [
+    "f01-h1",
+    "f01-h2-1",
+    "f01-h3-1",
+    "f01-p-reserve",
+    "f01-p-ledger",
+    "f01-ol-1",
+    "f01-ol-2",
+    "f01-ul-1",
+    "f01-ul-2",
+    "f01-page-1",
+    "f01-h2-2",
+    "f01-h3-2",
+    "f01-p-cancel",
+    "f01-p-onhand",
+    "f01-ul-3",
+    "f01-ul-4",
+    "f01-page-2"
+  ],
+  "fixture_id": "F01",
+  "key_text_assertions": [
+    {
+      "element_id": "f01-h1",
+      "text": "ORDERFLOW INVENTORY AND ORDER POLICY"
+    },
+    {
+      "element_id": "f01-h2-1",
+      "text": "Chapter 1. Order confirmation"
+    },
+    {
+      "element_id": "f01-h3-1",
+      "text": "1.1 Reservation timing"
+    },
+    {
+      "element_id": "f01-p-reserve",
+      "text": "Reserve inventory only after the order enters CONFIRMED state."
+    },
+    {
+      "element_id": "f01-p-ledger",
+      "text": "The reservation is a ledger quantity linked to the confirmed order."
+    },
+    {
+      "element_id": "f01-ol-1",
+      "text": "1. Validate the order items."
+    },
+    {
+      "element_id": "f01-ol-2",
+      "text": "2. Confirm the order."
+    },
+    {
+      "element_id": "f01-ul-1",
+      "text": "- Keep the stock ledger traceable."
+    },
+    {
+      "element_id": "f01-ul-2",
+      "text": "- Reject requests with a missing SKU."
+    },
+    {
+      "element_id": "f01-h2-2",
+      "text": "Chapter 2. Cancellation and release"
+    },
+    {
+      "element_id": "f01-h3-2",
+      "text": "2.1 Release rule"
+    },
+    {
+      "element_id": "f01-p-cancel",
+      "text": "When a CONFIRMED order is CANCELED, release its reserved quantity."
+    },
+    {
+      "element_id": "f01-p-onhand",
+      "text": "Do not release physical on-hand stock a second time."
+    },
+    {
+      "element_id": "f01-ul-3",
+      "text": "- Record the cancellation reason."
+    },
+    {
+      "element_id": "f01-ul-4",
+      "text": "- Retain the original order reference."
+    }
+  ],
+  "location_tolerance": {
+    "page": 0,
+    "relative_order": 0
+  },
+  "page_count": 2,
+  "source_files": [
+    "source/F01_policy_multipage.pdf"
+  ],
+  "structure_boundaries": [
+    {
+      "after": "f01-page-1",
+      "before": "f01-h2-2",
+      "kind": "page_break"
+    },
+    {
+      "chapter_number": 2,
+      "kind": "chapter",
+      "starts_at": "f01-h2-2"
+    }
+  ]
+}

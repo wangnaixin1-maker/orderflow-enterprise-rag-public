@@ -1,0 +1,110 @@
+{
+  "elements": [
+    {
+      "id": "f06-header",
+      "kind": "table_header",
+      "location": {
+        "row": 1
+      },
+      "text": "SKU | 物料编码 | 数量 | 单价 | 说明"
+    },
+    {
+      "id": "f06-row-a",
+      "kind": "table_row",
+      "location": {
+        "row": 2
+      },
+      "text": "LAB-A-001 | MAT-101 | 12 | 12.50 | 轴承采购"
+    },
+    {
+      "id": "f06-row-b",
+      "kind": "table_row",
+      "location": {
+        "row": 3
+      },
+      "text": "LAB-B-002 | MAT-102 | 5 | 8.75 | 密封圈补货"
+    },
+    {
+      "id": "f06-row-c",
+      "kind": "table_row",
+      "location": {
+        "row": 4
+      },
+      "text": "LAB-C-003 | MAT-103 | 2 | 120.00 | 巡检传感器"
+    }
+  ],
+  "expected_reading_order": [
+    "f06-header",
+    "f06-row-a",
+    "f06-row-b",
+    "f06-row-c"
+  ],
+  "fixture_id": "F06",
+  "key_text_assertions": [
+    {
+      "element_id": "f06-header",
+      "text": "SKU | 物料编码 | 数量 | 单价 | 说明"
+    },
+    {
+      "element_id": "f06-row-a",
+      "text": "LAB-A-001 | MAT-101 | 12 | 12.50 | 轴承采购"
+    },
+    {
+      "element_id": "f06-row-b",
+      "text": "LAB-B-002 | MAT-102 | 5 | 8.75 | 密封圈补货"
+    },
+    {
+      "element_id": "f06-row-c",
+      "text": "LAB-C-003 | MAT-103 | 2 | 120.00 | 巡检传感器"
+    }
+  ],
+  "location_tolerance": {
+    "row": 0
+  },
+  "source_files": [
+    "source/F06_purchasing.csv"
+  ],
+  "structure_boundaries": [
+    {
+      "data_rows": [
+        2,
+        3,
+        4
+      ],
+      "header_row": 1,
+      "kind": "table"
+    }
+  ],
+  "table": {
+    "headers": [
+      "SKU",
+      "物料编码",
+      "数量",
+      "单价",
+      "说明"
+    ],
+    "rows": [
+      [
+        "LAB-A-001",
+        "MAT-101",
+        "12",
+        "12.50",
+        "轴承采购"
+      ],
+      [
+        "LAB-B-002",
+        "MAT-102",
+        "5",
+        "8.75",
+        "密封圈补货"
+      ],
+      [
+        "LAB-C-003",
+        "MAT-103",
+        "2",
+        "120.00",
+        "巡检传感器"
+      ]
+    ]
+  }
+}

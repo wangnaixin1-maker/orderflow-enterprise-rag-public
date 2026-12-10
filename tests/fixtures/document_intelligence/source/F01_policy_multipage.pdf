@@ -1,0 +1,60 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 667 >>
+stream
+BT /F1 17 Tf 48 742 Td (ORDERFLOW INVENTORY AND ORDER POLICY) Tj ET
+BT /F1 15 Tf 48 694 Td (Chapter 1. Order confirmation) Tj ET
+BT /F1 13 Tf 48 660 Td (1.1 Reservation timing) Tj ET
+BT /F1 11 Tf 48 628 Td (Reserve inventory only after the order enters CONFIRMED state.) Tj ET
+BT /F1 11 Tf 48 596 Td (The reservation is a ledger quantity linked to the confirmed order.) Tj ET
+BT /F1 11 Tf 60 552 Td (1. Validate the order items.) Tj ET
+BT /F1 11 Tf 60 530 Td (2. Confirm the order.) Tj ET
+BT /F1 11 Tf 60 488 Td (- Keep the stock ledger traceable.) Tj ET
+BT /F1 11 Tf 60 466 Td (- Reject requests with a missing SKU.) Tj ET
+BT /F1 10 Tf 270 35 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 543 >>
+stream
+BT /F1 17 Tf 48 742 Td (ORDERFLOW INVENTORY AND ORDER POLICY) Tj ET
+BT /F1 15 Tf 48 694 Td (Chapter 2. Cancellation and release) Tj ET
+BT /F1 13 Tf 48 660 Td (2.1 Release rule) Tj ET
+BT /F1 11 Tf 48 628 Td (When a CONFIRMED order is CANCELED, release its reserved quantity.) Tj ET
+BT /F1 11 Tf 48 596 Td (Do not release physical on-hand stock a second time.) Tj ET
+BT /F1 11 Tf 60 552 Td (- Record the cancellation reason.) Tj ET
+BT /F1 11 Tf 60 530 Td (- Retain the original order reference.) Tj ET
+BT /F1 10 Tf 270 35 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000001040 00000 n 
+0000001166 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1759
+%%EOF

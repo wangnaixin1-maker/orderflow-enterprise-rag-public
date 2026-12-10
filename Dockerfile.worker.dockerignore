@@ -1,0 +1,10 @@
+# This Dockerfile's build context is the project root.
+**
+!app/
+!app/**
+!Dockerfile.worker
+!Dockerfile.worker.dockerignore
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.*

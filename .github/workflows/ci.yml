@@ -1,0 +1,31 @@
+name: Offline core
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  offline-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements-demo.txt
+            requirements-demo-test.txt
+      - name: Install offline demo and test dependencies
+        run: python -m pip install -r requirements-demo-test.txt
+      - name: Check Python syntax
+        run: python -m compileall -q app examples tests
+      - name: Run the offline example
+        run: python examples/minimal_demo.py
+      - name: Test canonical schema and offline pipeline
+        run: python -m pytest -q tests/test_canonical_schemas.py tests/test_minimal_demo.py

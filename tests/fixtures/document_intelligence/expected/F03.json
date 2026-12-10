@@ -1,0 +1,138 @@
+{
+  "elements": [
+    {
+      "id": "f03-h1",
+      "kind": "heading",
+      "location": {
+        "body_order": 1,
+        "level": 1
+      },
+      "text": "Equipment Inspection Standard"
+    },
+    {
+      "id": "f03-h2-1",
+      "kind": "heading",
+      "location": {
+        "body_order": 2,
+        "level": 2
+      },
+      "text": "Chapter 1 Routine checks"
+    },
+    {
+      "id": "f03-h3",
+      "kind": "heading",
+      "location": {
+        "body_order": 3,
+        "level": 3
+      },
+      "text": "1.1 Pump inspection"
+    },
+    {
+      "id": "f03-p-pump",
+      "kind": "paragraph",
+      "location": {
+        "body_order": 4
+      },
+      "text": "Inspect pump P-01 before the morning shift."
+    },
+    {
+      "id": "f03-list-1",
+      "kind": "numbered_list_item",
+      "location": {
+        "body_order": 5,
+        "ordinal": 1
+      },
+      "text": "Check pressure gauge."
+    },
+    {
+      "id": "f03-list-2",
+      "kind": "numbered_list_item",
+      "location": {
+        "body_order": 6,
+        "ordinal": 2
+      },
+      "text": "Record any leakage."
+    },
+    {
+      "id": "f03-h2-2",
+      "kind": "heading",
+      "location": {
+        "body_order": 7,
+        "level": 2
+      },
+      "text": "Chapter 2 Escalation"
+    },
+    {
+      "id": "f03-p-escalate",
+      "kind": "paragraph",
+      "location": {
+        "body_order": 8
+      },
+      "text": "Escalate unresolved alarms to the duty supervisor."
+    }
+  ],
+  "expected_reading_order": [
+    "f03-h1",
+    "f03-h2-1",
+    "f03-h3",
+    "f03-p-pump",
+    "f03-list-1",
+    "f03-list-2",
+    "f03-h2-2",
+    "f03-p-escalate"
+  ],
+  "fixture_id": "F03",
+  "footer_text": "Controlled copy - Page 1",
+  "header_text": "OrderFlow / Equipment Operations",
+  "key_text_assertions": [
+    {
+      "element_id": "f03-h1",
+      "text": "Equipment Inspection Standard"
+    },
+    {
+      "element_id": "f03-h2-1",
+      "text": "Chapter 1 Routine checks"
+    },
+    {
+      "element_id": "f03-h3",
+      "text": "1.1 Pump inspection"
+    },
+    {
+      "element_id": "f03-p-pump",
+      "text": "Inspect pump P-01 before the morning shift."
+    },
+    {
+      "element_id": "f03-list-1",
+      "text": "Check pressure gauge."
+    },
+    {
+      "element_id": "f03-list-2",
+      "text": "Record any leakage."
+    },
+    {
+      "element_id": "f03-h2-2",
+      "text": "Chapter 2 Escalation"
+    },
+    {
+      "element_id": "f03-p-escalate",
+      "text": "Escalate unresolved alarms to the duty supervisor."
+    }
+  ],
+  "location_tolerance": {
+    "body_order": 0,
+    "page": "not_asserted"
+  },
+  "source_files": [
+    "source/F03_structured.docx"
+  ],
+  "structure_boundaries": [
+    {
+      "kind": "section",
+      "starts_at": "f03-h2-1"
+    },
+    {
+      "kind": "section",
+      "starts_at": "f03-h2-2"
+    }
+  ]
+}

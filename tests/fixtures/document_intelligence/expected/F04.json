@@ -1,0 +1,192 @@
+{
+  "elements": [
+    {
+      "id": "f04-h1",
+      "kind": "heading",
+      "location": {
+        "body_order": 1,
+        "level": 1
+      },
+      "text": "Inspection Findings"
+    },
+    {
+      "id": "f04-p-before",
+      "kind": "paragraph",
+      "location": {
+        "body_order": 2
+      },
+      "text": "The table below is the approved inspection sequence."
+    },
+    {
+      "id": "f04-table-title",
+      "kind": "table_title",
+      "location": {
+        "body_order": 3,
+        "table_row": 1
+      },
+      "text": "Inspection result overview"
+    },
+    {
+      "id": "f04-header",
+      "kind": "table_header",
+      "location": {
+        "body_order": 3,
+        "table_row": 2
+      },
+      "text": "Check area | Device | Status | Owner"
+    },
+    {
+      "id": "f04-row-1",
+      "kind": "table_row",
+      "location": {
+        "body_order": 3,
+        "table_row": 3
+      },
+      "text": "North wing | Pump P-01 | Pass | Chen"
+    },
+    {
+      "id": "f04-row-2",
+      "kind": "table_row",
+      "location": {
+        "body_order": 3,
+        "table_row": 4
+      },
+      "text": "North wing | Valve V-02 | Repair | Li"
+    },
+    {
+      "id": "f04-row-3",
+      "kind": "table_row",
+      "location": {
+        "body_order": 3,
+        "table_row": 5
+      },
+      "text": "South wing | Sensor S-03 | Pass | Wang"
+    },
+    {
+      "id": "f04-p-after",
+      "kind": "paragraph",
+      "location": {
+        "body_order": 4
+      },
+      "text": "Repair Valve V-02 before next shift."
+    }
+  ],
+  "expected_reading_order": [
+    "f04-h1",
+    "f04-p-before",
+    "f04-table-title",
+    "f04-header",
+    "f04-row-1",
+    "f04-row-2",
+    "f04-row-3",
+    "f04-p-after"
+  ],
+  "fixture_id": "F04",
+  "footer_text": "Inspection record / internal",
+  "header_text": "OrderFlow Inspection",
+  "key_text_assertions": [
+    {
+      "element_id": "f04-h1",
+      "text": "Inspection Findings"
+    },
+    {
+      "element_id": "f04-p-before",
+      "text": "The table below is the approved inspection sequence."
+    },
+    {
+      "element_id": "f04-table-title",
+      "text": "Inspection result overview"
+    },
+    {
+      "element_id": "f04-header",
+      "text": "Check area | Device | Status | Owner"
+    },
+    {
+      "element_id": "f04-row-1",
+      "text": "North wing | Pump P-01 | Pass | Chen"
+    },
+    {
+      "element_id": "f04-row-2",
+      "text": "North wing | Valve V-02 | Repair | Li"
+    },
+    {
+      "element_id": "f04-row-3",
+      "text": "South wing | Sensor S-03 | Pass | Wang"
+    },
+    {
+      "element_id": "f04-p-after",
+      "text": "Repair Valve V-02 before next shift."
+    }
+  ],
+  "location_tolerance": {
+    "body_order": 0,
+    "page": "not_asserted",
+    "table_row": 0
+  },
+  "source_files": [
+    "source/F04_merged_table.docx"
+  ],
+  "structure_boundaries": [
+    {
+      "kind": "body_sequence",
+      "ordered_types": [
+        "paragraph",
+        "paragraph",
+        "table",
+        "paragraph"
+      ]
+    },
+    {
+      "ends_at": "f04-row-3",
+      "kind": "table",
+      "starts_at": "f04-table-title"
+    }
+  ],
+  "tables": [
+    {
+      "headers": [
+        "Check area",
+        "Device",
+        "Status",
+        "Owner"
+      ],
+      "id": "inspection-table",
+      "merged_ranges": [
+        {
+          "end_col": 4,
+          "end_row": 1,
+          "start_col": 1,
+          "start_row": 1,
+          "text": "Inspection result overview"
+        },
+        {
+          "end_col": 1,
+          "end_row": 4,
+          "start_col": 1,
+          "start_row": 3,
+          "text": "North wing"
+        }
+      ],
+      "rows": [
+        {
+          "area": "North wing",
+          "device": "Pump P-01",
+          "owner": "Chen",
+          "status": "Pass"
+        },
+        {
+          "area": "North wing",
+          "device": "Valve V-02",
+          "owner": "Li",
+          "status": "Repair"
+        },
+        {
+          "area": "South wing",
+          "device": "Sensor S-03",
+          "owner": "Wang",
+          "status": "Pass"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "elements": [
+    {
+      "id": "f05-stock-title",
+      "kind": "sheet_title",
+      "location": {
+        "cell": "A1",
+        "sheet": "Stock"
+      },
+      "text": "Inventory snapshot"
+    },
+    {
+      "id": "f05-stock-header",
+      "kind": "table_header",
+      "location": {
+        "row": 2,
+        "sheet": "Stock"
+      },
+      "text": "SKU | material_code | on_hand | note"
+    },
+    {
+      "id": "f05-stock-a",
+      "kind": "table_row",
+      "location": {
+        "row": 3,
+        "sheet": "Stock"
+      },
+      "text": "LAB-A-001 | MAT-101 | 120 | blank"
+    },
+    {
+      "id": "f05-stock-b",
+      "kind": "table_row",
+      "location": {
+        "row": 4,
+        "sheet": "Stock"
+      },
+      "text": "LAB-B-002 | MAT-102 | 75 | Safety stock"
+    },
+    {
+      "id": "f05-stock-c",
+      "kind": "table_row",
+      "location": {
+        "row": 5,
+        "sheet": "Stock"
+      },
+      "text": "LAB-C-003 | MAT-103 | 0 | blank"
+    },
+    {
+      "id": "f05-res-title",
+      "kind": "sheet_title",
+      "location": {
+        "cell": "A1",
+        "sheet": "Reservations"
+      },
+      "text": "Open reservations"
+    },
+    {
+      "id": "f05-res-header",
+      "kind": "table_header",
+      "location": {
+        "row": 2,
+        "sheet": "Reservations"
+      },
+      "text": "SKU | order_state | reserved_qty"
+    },
+    {
+      "id": "f05-res-a",
+      "kind": "table_row",
+      "location": {
+        "row": 3,
+        "sheet": "Reservations"
+      },
+      "text": "LAB-A-001 | CONFIRMED | 12"
+    },
+    {
+      "id": "f05-res-b",
+      "kind": "table_row",
+      "location": {
+        "row": 4,
+        "sheet": "Reservations"
+      },
+      "text": "LAB-B-002 | PENDING | 0"
+    }
+  ],
+  "expected_reading_order": [
+    "f05-stock-title",
+    "f05-stock-header",
+    "f05-stock-a",
+    "f05-stock-b",
+    "f05-stock-c",
+    "f05-res-title",
+    "f05-res-header",
+    "f05-res-a",
+    "f05-res-b"
+  ],
+  "fixture_id": "F05",
+  "key_text_assertions": [
+    {
+      "element_id": "f05-stock-title",
+      "text": "Inventory snapshot"
+    },
+    {
+      "element_id": "f05-stock-header",
+      "text": "SKU | material_code | on_hand | note"
+    },
+    {
+      "element_id": "f05-stock-a",
+      "text": "LAB-A-001 | MAT-101 | 120 | blank"
+    },
+    {
+      "element_id": "f05-stock-b",
+      "text": "LAB-B-002 | MAT-102 | 75 | Safety stock"
+    },
+    {
+      "element_id": "f05-stock-c",
+      "text": "LAB-C-003 | MAT-103 | 0 | blank"
+    },
+    {
+      "element_id": "f05-res-title",
+      "text": "Open reservations"
+    },
+    {
+      "element_id": "f05-res-header",
+      "text": "SKU | order_state | reserved_qty"
+    },
+    {
+      "element_id": "f05-res-a",
+      "text": "LAB-A-001 | CONFIRMED | 12"
+    },
+    {
+      "element_id": "f05-res-b",
+      "text": "LAB-B-002 | PENDING | 0"
+    }
+  ],
+  "location_tolerance": {
+    "cell": 0,
+    "row": 0,
+    "sheet_order": 0
+  },
+  "sheets": [
+    {
+      "blank_cells": [
+        "D3",
+        "D5"
+      ],
+      "headers": [
+        "SKU",
+        "material_code",
+        "on_hand",
+        "note"
+      ],
+      "merged_ranges": [
+        "A1:D1"
+      ],
+      "name": "Stock",
+      "rows": [
+        [
+          "LAB-A-001",
+          "MAT-101",
+          120,
+          null
+        ],
+        [
+          "LAB-B-002",
+          "MAT-102",
+          75,
+          "Safety stock"
+        ],
+        [
+          "LAB-C-003",
+          "MAT-103",
+          0,
+          null
+        ]
+      ]
+    },
+    {
+      "blank_cells": [],
+      "headers": [
+        "SKU",
+        "order_state",
+        "reserved_qty"
+      ],
+      "merged_ranges": [
+        "A1:C1"
+      ],
+      "name": "Reservations",
+      "rows": [
+        [
+          "LAB-A-001",
+          "CONFIRMED",
+          12
+        ],
+        [
+          "LAB-B-002",
+          "PENDING",
+          0
+        ]
+      ]
+    }
+  ],
+  "source_files": [
+    "source/F05_inventory.xlsx"
+  ],
+  "structure_boundaries": [
+    {
+      "kind": "sheet",
+      "name": "Stock",
+      "next_sheet": "Reservations"
+    },
+    {
+      "data_rows": [
+        3,
+        4,
+        5
+      ],
+      "header_row": 2,
+      "kind": "table",
+      "sheet": "Stock"
+    },
+    {
+      "data_rows": [
+        3,
+        4
+      ],
+      "header_row": 2,
+      "kind": "table",
+      "sheet": "Reservations"
+    }
+  ]
+}

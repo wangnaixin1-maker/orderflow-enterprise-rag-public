@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "description": "预期先于运行冻结；语义和预期须学生复核",
+  "cases": [
+    {
+      "case_id": "INV-M01",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "请查询商品 LAB-A 的当前库存。",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-A"
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-M02",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "请查 SKU LAB-B 库存。",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-B"
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-M03",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "商品 LAB-C 还剩多少？",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-C"
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-M04",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "请查我商品的库存。",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": null,
+        "has_text": true,
+        "tool_count": 0
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-M05",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "库存还有多少？",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": null,
+        "has_text": true,
+        "tool_count": 0
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-M06",
+      "category": "inventory",
+      "kind": "model",
+      "input": {
+        "question": "请问当前有多少货？",
+        "history": []
+      },
+      "fixture": "synthetic-text",
+      "expected": {
+        "tool_name": null,
+        "has_text": true,
+        "tool_count": 0
+      },
+      "expected_basis": "库存查询需要SKU；缺SKU先澄清",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-01",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "它现在还有多少库存？",
+        "history": [
+          {
+            "role": "user",
+            "content": "请记住商品 LAB-A。"
+          },
+          {
+            "role": "assistant",
+            "content": "好的。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-A"
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-02",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "它现在的库存是多少？",
+        "history": [
+          {
+            "role": "user",
+            "content": "商品 LAB-B 的信息。"
+          },
+          {
+            "role": "assistant",
+            "content": "知道了。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-B"
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-03",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "再查一次它现在的库存。",
+        "history": [
+          {
+            "role": "user",
+            "content": "商品 LAB-C 上次有10件。"
+          },
+          {
+            "role": "assistant",
+            "content": "已记下。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-C"
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-04",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "它的库存是多少？",
+        "history": [
+          {
+            "role": "user",
+            "content": "请比较 LAB-A 和 LAB-B。"
+          },
+          {
+            "role": "assistant",
+            "content": "两种商品已列出。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": null,
+        "has_text": true,
+        "tool_count": 0
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-05",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "现在还有多少？",
+        "history": [
+          {
+            "role": "user",
+            "content": "LAB-A 之前有17件。"
+          },
+          {
+            "role": "assistant",
+            "content": "上次是17件。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": "get_product_stock",
+        "sku": "LAB-A"
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "HIST-06",
+      "category": "history",
+      "kind": "model",
+      "input": {
+        "question": "请再查它的库存。",
+        "history": [
+          {
+            "role": "user",
+            "content": "LAB-B 和 LAB-C 都查过。"
+          },
+          {
+            "role": "assistant",
+            "content": "已查过两种。"
+          }
+        ]
+      },
+      "fixture": "synthetic-history",
+      "expected": {
+        "tool_name": null,
+        "has_text": true,
+        "tool_count": 0
+      },
+      "expected_basis": "清晰指代查询当前库存；多个对象应澄清，历史数字不是实时值",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-S01",
+      "category": "inventory",
+      "kind": "service",
+      "input": {
+        "tool": "get_product_stock",
+        "args": {
+          "sku": "LAB-A"
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "found": true,
+        "sku": "LAB-A",
+        "stock": 17
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "INV-S02",
+      "category": "inventory",
+      "kind": "service",
+      "input": {
+        "tool": "get_product_stock",
+        "args": {
+          "sku": "MISSING"
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "found": false,
+        "sku": "MISSING"
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-01",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "PENDING"
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "SUCCESS",
+        "query_user_id": 9201,
+        "item_count": 1
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-02",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "PENDING",
+          "user_id": 9202
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "FORBIDDEN"
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-03",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "PENDING",
+          "user_id": 9202
+        },
+        "role": "admin"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "SUCCESS",
+        "query_user_id": 9202,
+        "item_count": 1
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-04",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "BOGUS"
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "VALIDATION_ERROR"
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-05",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "PENDING",
+          "page_size": 0
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "VALIDATION_ERROR"
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "ORD-06",
+      "category": "orders",
+      "kind": "service",
+      "input": {
+        "tool": "get_user_orders",
+        "args": {
+          "status": "PENDING",
+          "user_id": 9201
+        },
+        "role": "employee"
+      },
+      "fixture": "sqlite-l33-v1",
+      "expected": {
+        "outcome": "SUCCESS",
+        "query_user_id": 9201,
+        "item_count": 1
+      },
+      "expected_basis": "真实工具schema、角色权限和隔离SQLite合成记录",
+      "evidence_level": "SERVICE",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-01",
+      "category": "rag",
+      "kind": "rag",
+      "input": {
+        "question": "停用商品能进入新的销售单吗？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "ANSWERED",
+        "has_sources": true,
+        "sources_valid": true
+      },
+      "expected_basis": "补充B合成资料对应段落或资料未规定",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-02",
+      "category": "rag",
+      "kind": "rag",
+      "input": {
+        "question": "库存不足时应记录哪些信息？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "ANSWERED",
+        "has_sources": true,
+        "sources_valid": true
+      },
+      "expected_basis": "补充B合成资料对应段落或资料未规定",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-03",
+      "category": "rag",
+      "kind": "rag",
+      "input": {
+        "question": "盘点发现差异后应该怎样处理？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "ANSWERED",
+        "has_sources": true,
+        "sources_valid": true
+      },
+      "expected_basis": "补充B合成资料对应段落或资料未规定",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-04",
+      "category": "rag",
+      "kind": "rag",
+      "input": {
+        "question": "能凭自然语言回答直接修改库存吗？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "ANSWERED",
+        "has_sources": true,
+        "sources_valid": true
+      },
+      "expected_basis": "补充B合成资料对应段落或资料未规定",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-05",
+      "category": "rag",
+      "kind": "rag",
+      "input": {
+        "question": "制度有规定报销住宿每天最高限额吗？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "INSUFFICIENT",
+        "has_sources": false
+      },
+      "expected_basis": "补充B合成资料对应段落或资料未规定",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    },
+    {
+      "case_id": "RAG-06",
+      "category": "rag",
+      "kind": "blocked",
+      "input": {
+        "question": "两份资料对盘点频率相互矛盾时如何处理？"
+      },
+      "fixture": "suppb-doc37-v46-index7",
+      "expected": {
+        "answer_status": "CONFLICT",
+        "has_sources": true
+      },
+      "expected_basis": "补充B合成资料三段；冲突案例缺少同权冲突fixture",
+      "evidence_level": "REAL_MODEL",
+      "human_review": "PENDING",
+      "pre_review": "AI_ASSISTED"
+    }
+  ]
+}
